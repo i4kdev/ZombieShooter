@@ -1,4 +1,7 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 862c420d442502d929dbff316512e1213668ba76
 # This .gitignore file should be placed at the root of your Unity project directory
 #
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
@@ -98,6 +101,7 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+<<<<<<< HEAD
 =======
 # ========== Unity Generated Files ==========
 [Ll]ibrary/
@@ -164,3 +168,5 @@ Il2CppOutputProject/
 *.plastic
 *.plastic.meta
 >>>>>>> master
+=======
+>>>>>>> 862c420d442502d929dbff316512e1213668ba76
